@@ -1,9 +1,6 @@
 name: Close PR Preview
 
-on:
-  pull_request_target:
-    types: [closed]
-
+on: workflow_dispatch
 jobs:
   Close:
     runs-on: ubuntu-latest
